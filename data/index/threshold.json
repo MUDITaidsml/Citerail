@@ -1,0 +1,37 @@
+{
+  "threshold": 0.75,
+  "source": "dev split only",
+  "dev_n": 8,
+  "sweep": [
+    {
+      "threshold": 0.25,
+      "correct": 8,
+      "n": 8
+    },
+    {
+      "threshold": 0.35,
+      "correct": 8,
+      "n": 8
+    },
+    {
+      "threshold": 0.45,
+      "correct": 8,
+      "n": 8
+    },
+    {
+      "threshold": 0.55,
+      "correct": 8,
+      "n": 8
+    },
+    {
+      "threshold": 0.65,
+      "correct": 8,
+      "n": 8
+    },
+    {
+      "threshold": 0.75,
+      "correct": 8,
+      "n": 8
+    }
+  ]
+}
