@@ -1,0 +1,56 @@
+{
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "rerank_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "llm": "extractive",
+  "threshold": 0.75,
+  "threshold_source": "Selected on the dev split only. Ties keep the higher threshold.",
+  "dev_sweep": [
+    {
+      "threshold": 0.25,
+      "correct": 8,
+      "n": 8
+    },
+    {
+      "threshold": 0.35,
+      "correct": 8,
+      "n": 8
+    },
+    {
+      "threshold": 0.45,
+      "correct": 8,
+      "n": 8
+    },
+    {
+      "threshold": 0.55,
+      "correct": 8,
+      "n": 8
+    },
+    {
+      "threshold": 0.65,
+      "correct": 8,
+      "n": 8
+    },
+    {
+      "threshold": 0.75,
+      "correct": 8,
+      "n": 8
+    }
+  ],
+  "test": {
+    "n": 42,
+    "answerable": 36,
+    "unanswerable": 6,
+    "hit@1": 0.6666666666666666,
+    "hit@3": 0.8333333333333334,
+    "hit@5": 0.8611111111111112,
+    "mrr": 0.7623346560846561,
+    "citation_precision": 0.45959595959595956,
+    "faithfulness": 1.0,
+    "citation_precision_n": 33,
+    "faithfulness_n": 33,
+    "abstention_accuracy_unanswerable": 1.0,
+    "false_refusal_rate_answerable": 0.08333333333333333,
+    "reference_token_recall": 0.5896493938160605
+  },
+  "table_markdown": "| Metric | Score | Count |\n| --- | ---: | --- |\n| Hit@1 | 0.667 | 36 answerable |\n| Hit@3 | 0.833 | 36 answerable |\n| Hit@5 | 0.861 | 36 answerable |\n| MRR | 0.762 | 36 answerable |\n| Citation precision | 0.460 | 33 answered |\n| Faithfulness | 1.000 | 33 answered |\n| Unanswerable abstention | 1.000 | 6 unanswerable |\n| False refusal | 0.083 | 36 answerable |\n| Reference token recall | 0.590 | 36 answerable, refusals score 0 |"
+}
