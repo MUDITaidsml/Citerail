@@ -1,0 +1,242 @@
+[
+  {
+    "id": "rbi-penal-charges",
+    "regulator": "RBI",
+    "title": "Fair Lending Practice - Penal Charges in Loan Accounts",
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12527",
+    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/FAIRLENDINGPRACTICE1B9DBE75410B4DA881E6EF953304B6F7.PDF",
+    "filename": "rbi-penal-charges.pdf"
+  },
+  {
+    "id": "rbi-gold-loans",
+    "regulator": "RBI",
+    "title": "Gold loans - Irregular practices observed in grant of loans against pledge of gold ornaments and jewellery",
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12735",
+    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI74300924007B5C91C2704D8C8F5152E2FC314A66.PDF",
+    "filename": "rbi-gold-loans.pdf"
+  },
+  {
+    "id": "rbi-srva",
+    "regulator": "RBI",
+    "title": "Special Rupee Vostro Accounts (SRVAs)",
+    "source_url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13581",
+    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/Notification/PDFs/NOTI2033D4B28F9A3A54B548FF6B13A8E8F5355.PDF",
+    "filename": "rbi-srva.pdf"
+  },
+  {
+    "id": "rbi-ficn",
+    "regulator": "RBI",
+    "title": "Fake Indian Currency Notes (FICNs) - Detection, Reporting and Monitoring",
+    "source_url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13662",
+    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/Notification/PDFs/NT22031600C31BC5F403AA3CD3FF99E8410E4.PDF",
+    "filename": "rbi-ficn.pdf"
+  },
+  {
+    "id": "rbi-natural-calamities",
+    "regulator": "RBI",
+    "title": "Relief Measures in Areas Affected by Natural Calamities",
+    "source_url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13692",
+    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/Notification/PDFs/NT25078C7CF5A327F4156953274A52F7DB8AE.PDF",
+    "filename": "rbi-natural-calamities.pdf"
+  },
+  {
+    "id": "rbi-fema-review",
+    "regulator": "RBI",
+    "title": "Review of Circulars issued under Foreign Exchange Management Act, 1999 (FEMA)",
+    "source_url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13696",
+    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/Notification/PDFs/NT254F42FDC8A07F849ED856846F96E6FE308.PDF",
+    "filename": "rbi-fema-review.pdf"
+  },
+  {
+    "id": "rbi-otc-novation",
+    "regulator": "RBI",
+    "title": "Novation of OTC Derivative Contracts",
+    "source_url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13706",
+    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/Notification/PDFs/NT263695FF625A09A48248840B53359D48063.PDF",
+    "filename": "rbi-otc-novation.pdf"
+  },
+  {
+    "id": "rbi-exim-maldives",
+    "regulator": "RBI",
+    "title": "Exim Bank's GOI-supported Line of Credit to the Government of Maldives",
+    "source_url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13712",
+    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/Notification/PDFs/NT269D2CF6DE13687460D8CFB6E8AD0CDEF4E.PDF",
+    "filename": "rbi-exim-maldives.pdf"
+  },
+  {
+    "id": "rbi-form-a2",
+    "regulator": "RBI",
+    "title": "Online submission of Form A2: Removal of limits on amount of remittance",
+    "source_url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13724",
+    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/Notification/PDFs/NT2796737482352AE4E488C0ECB304A05CDE1.PDF",
+    "filename": "rbi-form-a2.pdf"
+  },
+  {
+    "id": "rbi-nrd-csr",
+    "regulator": "RBI",
+    "title": "Non-Resident Deposits - Comprehensive Single Return (NRD-CSR) (R012)",
+    "source_url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13725",
+    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/Notification/PDFs/NT2800AE75657FD144B8ABC111ECF504BCC06.PDF",
+    "filename": "rbi-nrd-csr.pdf"
+  },
+  {
+    "id": "rbi-interbank-dealings",
+    "regulator": "RBI",
+    "title": "Risk Management and Inter-Bank Dealings",
+    "source_url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13737",
+    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/Notification/PDFs/291NT8DE5483CA3F84609A0CA56720CD64103.PDF",
+    "filename": "rbi-interbank-dealings.pdf"
+  },
+  {
+    "id": "rbi-fx-risk-reserve",
+    "regulator": "RBI",
+    "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve",
+    "source_url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13738",
+    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/Notification/PDFs/292NT63009643AFA847A48C9A73F31E26175F.PDF",
+    "filename": "rbi-fx-risk-reserve.pdf"
+  },
+  {
+    "id": "rbi-fema-compounding",
+    "regulator": "RBI",
+    "title": "Delegation of Compounding of certain Contraventions under FEMA, 1999",
+    "source_url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13745",
+    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/Notification/PDFs/NT298AC9CBAC4415B41D5B6CE45FF58A5AB54.PDF",
+    "filename": "rbi-fema-compounding.pdf"
+  },
+  {
+    "id": "rbi-fema-trade",
+    "regulator": "RBI",
+    "title": "Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026",
+    "source_url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13750",
+    "pdf_url": "https://rbidocs.rbi.org.in/rdocs/Notification/PDFs/FEMA23RA03112026F5D7706996DD3493DAD9E0899C64D4793.PDF",
+    "filename": "rbi-fema-trade.pdf"
+  },
+  {
+    "id": "sebi-accredited-investors",
+    "regulator": "SEBI",
+    "title": "Review of the framework for Accredited Investors",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/review-of-the-framework-for-accredited-investors_105618.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1793874966416.pdf",
+    "filename": "sebi-accredited-investors.pdf"
+  },
+  {
+    "id": "sebi-kyc-kra",
+    "regulator": "SEBI",
+    "title": "Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf",
+    "filename": "sebi-kyc-kra.pdf"
+  },
+  {
+    "id": "sebi-currency-limits",
+    "regulator": "SEBI",
+    "title": "Revision of limits relating to requirement of underlying exposure for currency derivatives contracts",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/revision-of-limits-relating-to-requirement-of-underlying-exposure-for-currency-derivatives-contracts_105614.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1793872119320.pdf",
+    "filename": "sebi-currency-limits.pdf"
+  },
+  {
+    "id": "sebi-mf-net-settlement",
+    "regulator": "SEBI",
+    "title": "Framework for net settlement of funds for transactions undertaken by mutual fund schemes in cash market",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/framework-for-net-settlement-of-funds-for-transactions-undertaken-by-mutual-fund-schemes-in-cash-market_105616.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1793874209372.pdf",
+    "filename": "sebi-mf-net-settlement.pdf"
+  },
+  {
+    "id": "sebi-fpi-etcd",
+    "regulator": "SEBI",
+    "title": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795778944519.PDF",
+    "filename": "sebi-fpi-etcd.pdf"
+  },
+  {
+    "id": "sebi-fpi-kyc",
+    "regulator": "SEBI",
+    "title": "Rationalisation of periodicity of KYC review for FPIs",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/oct-2026/rationalisation-of-periodicity-of-kyc-review-for-fpis_105504.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1793358139677.pdf",
+    "filename": "sebi-fpi-kyc.pdf"
+  },
+  {
+    "id": "sebi-kyc-proi",
+    "regulator": "SEBI",
+    "title": "Review of Know Your Client process for individual Person Resident Outside India clients",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/review-of-know-your-client-process-for-individual-person-resident-outside-india-clients_105603.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1793791897866.pdf",
+    "filename": "sebi-kyc-proi.pdf"
+  },
+  {
+    "id": "sebi-reit-dr",
+    "regulator": "SEBI",
+    "title": "Framework for Issuance of Depository Receipts on Units of REITs",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/framework-for-issuance-of-depository-receipts-on-units-of-reits-_105558.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1793621551097.pdf",
+    "filename": "sebi-reit-dr.pdf"
+  },
+  {
+    "id": "sebi-invit-dr",
+    "regulator": "SEBI",
+    "title": "Framework for Issuance of Depository Receipts on Units of InvITs",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/framework-for-issuance-of-depository-receipts-on-units-of-invits-_105557.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1793621416499.pdf",
+    "filename": "sebi-invit-dr.pdf"
+  },
+  {
+    "id": "sebi-ra-call-records",
+    "regulator": "SEBI",
+    "title": "Review of regulatory requirement for maintenance of call records of institutional clients by Research Analysts or Research Entities",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/oct-2026/review-of-regulatory-requirement-for-maintenance-of-call-records-of-institutional-clients-by-research-analysts-or-research-entities_105400.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792753022042.pdf",
+    "filename": "sebi-ra-call-records.pdf"
+  },
+  {
+    "id": "sebi-epi-margin",
+    "regulator": "SEBI",
+    "title": "Margin Waiver on Subsequent Buy/Sell Transactions Post Early Pay-In (EPI) in Cash Segment",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/oct-2026/margin-waiver-on-subsequent-buy-sell-transactions-post-early-pay-in-epi-in-cash-segment_105364.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792668596460.pdf",
+    "filename": "sebi-epi-margin.pdf"
+  },
+  {
+    "id": "sebi-merchant-banker",
+    "regulator": "SEBI",
+    "title": "Exemption from the requirement of mandatory merchant banker appointment for debt issued through private placement by certain listed issuers",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/oct-2026/exemption-from-the-requirement-of-mandatory-merchant-banker-appointment-for-debt-issued-through-private-placement-by-certain-listed-issuers_105080.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1791374560264.pdf",
+    "filename": "sebi-merchant-banker.pdf"
+  },
+  {
+    "id": "sebi-isin",
+    "regulator": "SEBI",
+    "title": "Review of provisions related to International Securities Identification Number (ISIN) for debt securities issued on private placement basis",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/oct-2026/review-of-provisions-related-to-international-securities-identification-number-isin-for-debt-securities-issued-on-private-placement-basis_105076.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1791374056536.pdf",
+    "filename": "sebi-isin.pdf"
+  },
+  {
+    "id": "sebi-closing-auction",
+    "regulator": "SEBI",
+    "title": "Review of certain aspects of the Closing Auction Session, market timings and settlement methodology for derivatives contracts",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/oct-2026/review-of-certain-aspects-of-the-closing-auction-session-market-timings-and-settlement-methodology-for-derivatives-contracts_105293.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792079571420.pdf",
+    "filename": "sebi-closing-auction.pdf"
+  },
+  {
+    "id": "sebi-position-limits",
+    "regulator": "SEBI",
+    "title": "Review of Position Limits for Clients and Penalty Provisions for Violation / Breach of Position Limits for Commodity Derivatives Segment",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/sep-2026/review-of-position-limits-for-clients-and-penalty-provisions-for-violation-breach-of-position-limits-for-commodity-derivatives-segment_104387.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1791806752815.pdf",
+    "filename": "sebi-position-limits.pdf"
+  },
+  {
+    "id": "sebi-credit-risk-o-meter",
+    "regulator": "SEBI",
+    "title": "Introduction of Credit Risk-o-Meter as an additional disclosure mechanism for debt securities",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/oct-2026/introduction-of-credit-risk-o-meter-as-an-additional-disclosure-mechanism-for-debt-securities_105081.html",
+    "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1791436170839.pdf",
+    "filename": "sebi-credit-risk-o-meter.pdf"
+  }
+]
