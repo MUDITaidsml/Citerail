@@ -16,6 +16,8 @@ CiteRail answers questions from a fixed set of public Reserve Bank of India and 
 
 Built by [Mudit Sajal](https://github.com/MUDITaidsml) in Bengaluru.
 
+Live demo: [huggingface.co/spaces/Mudit08/citerail](https://huggingface.co/spaces/Mudit08/citerail)
+
 This is not legal advice. The corpus is a snapshot of 30 circulars, not the full body of Indian financial regulation, and it is not updated when a circular is amended.
 
 ## Problem
@@ -146,6 +148,8 @@ pytest
 The tests cover chunking, rank fusion, the quote writer, the metric arithmetic, the catalog size and source URLs, and the requirement that every labeled passage is a substring of the named chunk. They do not download the embedding model.
 
 ## Hugging Face Space
+
+The live demo is [https://huggingface.co/spaces/Mudit08/citerail](https://huggingface.co/spaces/Mudit08/citerail).
 
 The header of this README is a Gradio Space config for SDK 6.32.0. The Dockerfile is for a local container and is not the Space runtime while `sdk: gradio` is set.
 
