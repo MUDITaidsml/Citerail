@@ -6,6 +6,7 @@ import html
 import json
 import os
 
+import spaces  # must be imported before torch, which sentence-transformers pulls in
 import gradio as gr
 
 from citerail.config import EMBED_MODEL, MANIFEST_PATH, QUESTIONS_PATH, RERANK_MODEL, refusal_threshold
@@ -97,6 +98,7 @@ def _render(result) -> str:
     return f'<div class="rail">{body}{note}{backend}{heading}{cards}</div>'
 
 
+@spaces.GPU(duration=120)
 def respond(question: str, regulator: str):
     if not (question or "").strip():
         return "<p class='hint'>Ask a question about one of the indexed circulars.</p>"
